@@ -1,0 +1,47 @@
+{
+  "name": "beepable",
+  "owner": {
+    "name": "Beepable",
+    "email": "support@beepable.ai"
+  },
+  "metadata": {
+    "description": "Free LinkedIn skills from Beepable: the BEEP method (Build, Engage, Educate, Promote) for winning clients on LinkedIn with your own AI.",
+    "version": "2.1.0"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-ai-skills",
+      "description": "The BEEP method for LinkedIn as Agent Skills: profile makeover, list building, hand-raiser messages, comments, posts and a voice check. Your AI drafts, you send. Nothing logs in to LinkedIn.",
+      "version": "2.1.0",
+      "author": {
+        "name": "Beepable",
+        "url": "https://beepable.ai"
+      },
+      "homepage": "https://beepable.ai/guides/ai-on-linkedin/",
+      "repository": "https://github.com/beepable/linkedin-ai-skills",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "linkedin",
+        "beep-method",
+        "sales",
+        "coaching",
+        "consulting",
+        "outreach",
+        "social-selling",
+        "copywriting"
+      ],
+      "category": "productivity",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/linkedin-beep-method",
+        "./skills/linkedin-comment-coach",
+        "./skills/linkedin-hand-raiser",
+        "./skills/linkedin-list-builder",
+        "./skills/linkedin-post-writer",
+        "./skills/linkedin-profile-makeover",
+        "./skills/linkedin-voice-check"
+      ]
+    }
+  ]
+}

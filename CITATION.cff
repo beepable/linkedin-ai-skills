@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or share these skills, please cite the guide they come from."
+title: "LinkedIn AI skills: the BEEP method for your AI"
+type: software
+authors:
+  - name: "Beepable"
+    website: "https://beepable.ai"
+version: "2.1.0"
+date-released: "2026-12-19"
+license: CC-BY-4.0
+repository-code: "https://github.com/beepable/linkedin-ai-skills"
+url: "https://beepable.ai/guides/ai-on-linkedin/"
+keywords: [linkedin, ai, beep-method, agent-skills, claude, chatgpt, gemini]
+references:
+  - type: book
+    title: "How to Use AI on LinkedIn"
+    authors:
+      - name: "Beepable"
+    url: "https://beepable.ai/guides/ai-on-linkedin/"
